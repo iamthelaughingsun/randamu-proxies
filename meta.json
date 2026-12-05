@@ -1,0 +1,17 @@
+{
+ "updated_at": "2026-12-05T20:06:29+00:00",
+ "alive": 22357,
+ "by_scheme": {
+  "http": 13806,
+  "https": 2251,
+  "socks4": 3286,
+  "socks5": 3014
+ },
+ "median_latency_ms": 1097,
+ "fastest_latency_ms": 37,
+ "db": {
+  "alive": 22357,
+  "dead": 1856717,
+  "total": 1879074
+ }
+}
